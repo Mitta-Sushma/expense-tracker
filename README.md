@@ -1,63 +1,77 @@
 # 💰 Expense Tracker REST API
 
-A secure, production-ready Expense Tracker REST API built using **Spring Boot**. This application enables users to securely manage their personal expenses using **JWT Authentication**, **Role-Based Authorization**, **Pagination**, **Sorting**, **Dynamic Filtering**, **Docker**, and **Unit Testing**.
+A production-ready Expense Tracker REST API built using Spring Boot. This application allows users to securely manage their personal expenses with JWT Authentication, Role-Based Authorization, Pagination, Filtering, Sorting, Docker, Railway MySQL, and Unit Testing.
 
 ---
 
-# 🚀 Features
+## 🌐 Live Demo
 
-- ✅ User Registration
-- ✅ User Login
-- ✅ JWT Authentication
-- ✅ Spring Security
-- ✅ Role-Based Authorization
-- ✅ CRUD Operations for Expenses
-- ✅ DTO Architecture
-- ✅ Input Validation
-- ✅ Global Exception Handling
-- ✅ Pagination
-- ✅ Sorting
-- ✅ Dynamic Filtering using JPA Specifications
-- ✅ Swagger/OpenAPI Documentation
-- ✅ Unit Testing using JUnit 5 & Mockito
-- ✅ Docker Containerization
-- ✅ Docker Compose Support
-- ✅ MySQL Database Integration
+### 🚀 Live API
+https://YOUR-RENDER-URL.onrender.com
+
+### 📖 Swagger API Documentation
+https://YOUR-RENDER-URL.onrender.com/swagger-ui/index.html
 
 ---
 
-# 🛠 Tech Stack
+## 🚀 Features
 
-## Backend
+- User Registration
+- User Login
+- JWT Authentication
+- Spring Security
+- Role-Based Authorization
+- CRUD Operations for Expenses
+- DTO Pattern
+- Input Validation
+- Global Exception Handling
+- Pagination
+- Sorting
+- Dynamic Filtering (JPA Specifications)
+- Swagger/OpenAPI Documentation
+- Unit Testing (JUnit 5 & Mockito)
+- Docker Support
+- Railway MySQL Integration
+- Render Cloud Deployment
+
+---
+
+## 🛠 Tech Stack
+
+### Backend
 - Java 21
 - Spring Boot
 - Spring Security
 - Spring Data JPA
 - Hibernate
 
-## Database
-- MySQL
+### Database
+- MySQL (Railway)
 
-## Authentication
+### Authentication
 - JWT (JSON Web Token)
 
-## API Documentation
+### API Documentation
 - Swagger / OpenAPI
 
-## Testing
+### Testing
 - JUnit 5
 - Mockito
 
-## Build Tool
+### Build Tool
 - Maven
 
-## Containerization
+### Containerization
 - Docker
 - Docker Compose
 
+### Deployment
+- Render
+- Railway
+
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```
 src
@@ -75,13 +89,13 @@ src
 
 ---
 
-# 🔐 Authentication
+## 🔐 Authentication
 
-This project uses **JWT Authentication**.
+This project uses JWT Authentication.
 
 After successful login:
 
-- JWT Token is generated.
+- A JWT Token is generated.
 - Every protected endpoint requires:
 
 ```
@@ -90,89 +104,53 @@ Authorization: Bearer YOUR_JWT_TOKEN
 
 ---
 
-# 📖 API Documentation
-
-## Running Locally
+## 📖 API Documentation
 
 Swagger UI
 
 ```
-http://localhost:8080/swagger-ui/index.html
-```
-
-OpenAPI Docs
-
-```
-http://localhost:8080/v3/api-docs
-```
-
-## Running with Docker
-
-Swagger UI
-
-```
-http://localhost:8081/swagger-ui/index.html
-```
-
-OpenAPI Docs
-
-```
-http://localhost:8081/v3/api-docs
+https://YOUR-RENDER-URL.onrender.com/swagger-ui/index.html
 ```
 
 ---
 
-# 🐳 Running with Docker
+## 🐳 Running with Docker
 
-## Build Docker Image
+Build Docker Image
 
 ```bash
 docker build -t expense-tracker .
 ```
 
-## Start Containers
+Run Docker Compose
 
 ```bash
-docker compose up --build
+docker-compose up --build
 ```
 
 ---
 
-# 💻 Running Locally
+## 💻 Run Locally
 
-## 1. Clone Repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/Mitta-Sushma/expense-tracker.git
 ```
 
-## 2. Open the Project
+### Open Project
 
-Import the project into **IntelliJ IDEA**.
+Import into IntelliJ IDEA.
 
-## 3. Configure MySQL
+### Configure Database
 
-Create a MySQL database and update the datasource in:
+Update:
 
 ```
-src/main/resources/application.properties
+application.properties
 ```
 
-Example:
-
-```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/expense_tracker
-spring.datasource.username=YOUR_USERNAME
-spring.datasource.password=YOUR_PASSWORD
-```
-
-## 4. Build the Project
-
-```bash
-mvn clean install
-```
-
-## 5. Run the Application
+### Run
 
 Run:
 
@@ -182,50 +160,92 @@ ExpenseTrackerApplication.java
 
 ---
 
-# 📌 Implemented Features
+## 📸 Screenshots
 
-- ✔ JWT Authentication
-- ✔ Spring Security
-- ✔ CRUD Operations
-- ✔ DTO Pattern
-- ✔ Validation
-- ✔ Global Exception Handling
-- ✔ Pagination
-- ✔ Sorting
-- ✔ Dynamic Filtering using JPA Specifications
-- ✔ Swagger Documentation
-- ✔ Unit Testing
-- ✔ Docker
-- ✔ Docker Compose
+### Swagger UI
+
+![Swagger UI](screenshots/swagger-ui.png)
+
+![img_10.png](img_10.png)
 
 ---
 
-# 📷 Screenshots
+### Register API
 
-> Add screenshots here after deployment.
+![img.png](img.png)
 
-- Swagger UI
-- Docker Containers
-- MySQL Database
-- API Testing using Postman
+![img_1.png](img_1.png)
 
 ---
 
-# 🎯 Future Improvements
+### Login API
 
-- Refresh Token Authentication
+![img_2.png](img_2.png)
+
+![img_3.png](img_3.png)
+
+---
+
+### Expense APIs
+
+![img_5.png](img_5.png)
+
+![img_6.png](img_6.png)
+
+---
+
+### Railway Database
+
+![img_7.png](img_7.png)
+
+![img_8.png](img_8.png)
+
+---
+
+### Render Deployment
+
+![img_9.png](img_9.png)
+
+URL: https://expense-tracker-m1sw.onrender.com
+
+---
+
+## ✅ Implemented Features
+
+- JWT Authentication
+- Spring Security
+- Role-Based Authorization
+- CRUD Operations
+- DTO Pattern
+- Validation
+- Global Exception Handling
+- Pagination
+- Sorting
+- Dynamic Filtering (JPA Specifications)
+- Swagger Documentation
+- Unit Testing
+- Docker
+- Docker Compose
+- Railway MySQL
+- Render Deployment
+
+---
+
+## 🎯 Future Improvements
+
+- Refresh Token
 - Email Verification
 - Password Reset
 - Expense Analytics Dashboard
 - Monthly Reports
 - File Upload Support
+- Integration Testing
 - CI/CD Pipeline
 - Kubernetes Deployment
-- Cloud Deployment (AWS / Azure / GCP)
 
 ---
 
-# 👩‍💻 Author
+## 👩‍💻 Author
 
 **Mitta Sushma**
 
@@ -234,4 +254,4 @@ https://github.com/Mitta-Sushma
 
 ---
 
-⭐ If you found this project useful, please consider giving it a **Star** on GitHub!
+⭐ If you found this project useful, please consider giving it a Star.

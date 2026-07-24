@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: expense-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: Sushma@12345
+      MYSQL_DATABASE: expense_tracker
+    ports:
+      - "3307:3306"
+
+  app:
+    build: .
+    container_name: expense-app
+    ports:
+      - "8081:8080"
+    depends_on:
+      - mysql

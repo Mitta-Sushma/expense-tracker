@@ -27,6 +27,11 @@ public class ExpenseController {
         this.controllService = constructorService;
     }
 
+    @GetMapping("/")
+    public String home(){
+        return "Expense Tracker API is running successfully! visit https://expense-tracker-m1sw.onrender.com/swagger-ui/index.html for API documentation.";
+    }
+
     @PostMapping("/user/{userId}/expenses")
     public ResponseEntity<ExpenseResponseDto> addExpense(@PathVariable Long userId, @Valid @RequestBody ExpenseRequestDto dto){
         ExpenseResponseDto createexpense =controllService.saveExpense(userId,dto);

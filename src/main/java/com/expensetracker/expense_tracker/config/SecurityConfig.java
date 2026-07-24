@@ -31,7 +31,7 @@ public class SecurityConfig {
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception{
         http.csrf(csrf->csrf.disable())
                 .authorizeHttpRequests(auth
-                        ->auth.requestMatchers("/register","/login","/swagger-ui/**","/v3/api-docs/**").permitAll()
+                        ->auth.requestMatchers("/","/register","/login","/swagger-ui/**","/v3/api-docs/**").permitAll()
                         .anyRequest().authenticated()).addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class) ;
         return http.build();
     }

@@ -7,10 +7,10 @@ A production-ready Expense Tracker REST API built using Spring Boot. This applic
 ## 🌐 Live Demo
 
 ### 🚀 Live API
-https://YOUR-RENDER-URL.onrender.com
+https://expense-tracker-m1sw.onrender.com
 
 ### 📖 Swagger API Documentation
-https://YOUR-RENDER-URL.onrender.com/swagger-ui/index.html
+https://expense-tracker-m1sw.onrender.com/swagger-ui/index.html
 
 ---
 
@@ -109,7 +109,7 @@ Authorization: Bearer YOUR_JWT_TOKEN
 Swagger UI
 
 ```
-https://YOUR-RENDER-URL.onrender.com/swagger-ui/index.html
+https://expense-tracker-m1sw.onrender.com/swagger-ui/index.html
 ```
 
 ---
